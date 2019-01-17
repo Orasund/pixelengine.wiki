@@ -12,32 +12,50 @@ type Mark
     | Cross
 ```
 
+The board is a 3x3 grid. The ["elm"](https://www.youtube.com/watch?v=IcgmSRJHu_8) way would be to introduce a new type:
 ```elm
-{------------------------
-   TYPES
-------------------------}
+type Thirds
+    = First
+    | Second
+    | Thrids
+
+type alias grid =
+    ( Thirds, Thirds )
+```
+but this just complicates things.
+
+So let's implement it in a the easier way.
+```elm
 type alias Grid =
     Dict ( Int, Int ) Mark
+```
+The state of an ongoing Tic Tac Toe-game consists of two things: The board and the current player.
 
+![Model](https://orasund.github.io/pixelengine/tictactoe2.png "Model")
 
+**Note:**  
+Think of the Model as the state of the game. In Elm the convention is to name it "Model", but for games this term might be confusing.
+```elm
 type alias Model =
     { grid : Grid
     , nextMark : Mark
     }
+```
+What are the things a user should be able to do?
+* We want to be able to place a mark. (`setMark (x,y)`)
+* Once the game is over we want to be able to `reset` the game.
 
-
+Additionally, we need a "Do Nothing" `Msg`. This is because the `PixelEngine`-package also listens to keyboard.
+```elm
 type Msg
     = SetMark ( Int, Int )
     | Reset
-    | None --having a "Do nothing" Msg is often quite a cheap fix.
+    | None --having a "Do nothing" `Msg` is often quite a cheap fix.
+```
+# Initial State
 
-
-
-{------------------------
-   INIT
-------------------------}
-
-
+# Work In Progress
+```elm
 newGame : Model
 newGame =
     { grid = Dict.empty
@@ -218,7 +236,7 @@ view { grid } =
             , background = background
             }
             (foldOverGrid
-                { width = 2, height = 2 }
+                { width = 3, height = 3 }
                 (\(( x, y ) as pos) ->
                     ( ( 1 + x, 1 + y )
                     , grid |> getTile pos
