@@ -132,6 +132,7 @@ update msg ({ grid, nextMark } as model) =
             defaultCase
 ```
 ## View
+### Tiles
 ```elm
 getTile : ( Int, Int ) -> Grid -> Tile Msg
 getTile ( x, y ) grid =
@@ -158,8 +159,20 @@ getTile ( x, y ) grid =
 
         Nothing ->
             none ( x, y )
+```
+For our game we use four Tiles:
+* empty Cell
+* Cell filled with a nought
+* Cell filled with a cross
+* restart button
 
+**Note:**  
+everything that is clickable needs to be a tile. Thats why the restart button needs to have its own Tile.
 
+![Tileset](https://orasund.github.io/pixelengine/tictactoe3.png "Tileset")
+
+## Drawing The Screen
+```elm
 foldOverGrid : { width : Int, height : Int } -> (( Int, Int ) -> a) -> List a
 foldOverGrid { width, height } function =
     List.range 0 (width - 1)
@@ -228,3 +241,5 @@ view { grid } =
         ]
     }
 ```
+With the way how we implemented the grid, its now important that we no draw every element of the 3x3 grid.
+For this i have created a foldOverGrid function that can be used in similar projects as well.
