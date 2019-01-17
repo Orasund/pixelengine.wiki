@@ -1,46 +1,58 @@
 # Tic Tac Toe Tutorial
-Check out [the demo](https://orasund.github.io/pixelengine/TicTacToe) and the [source files](https://github.com/Orasund/pixelengine/blob/master/examples/TicTacToe/Main.elm) to follow the tutorial.
+Check out [the demo](https://orasund.github.io/pixelengine/TicTacToe/) and the [source files](https://github.com/Orasund/pixelengine/blob/master/examples/TicTacToe/Main.elm) to follow the tutorial.
 
 ## Types
-In Tic Tac Toe we have two players: one is playing Noughts, the other Crosses.
-
-![Noughts and Crosses](https://orasund.github.io/pixelengine/tictactoe1.png "Noughts and Crosses")
-
+### Players
 ```elm
 type Mark
     = Nought
     | Cross
 ```
+In Tic Tac Toe we have two players: one is playing Noughts, the other Crosses.
 
-The board is a 3x3 grid. The ["elm"](https://www.youtube.com/watch?v=IcgmSRJHu_8) way would be to introduce a new type:
+![Noughts and Crosses](https://orasund.github.io/pixelengine/tictactoe1.png "Noughts and Crosses")
+
+### Board
+```elm
+type alias Grid =
+    Dict ( Int, Int ) Mark
+```
+The board is a 3x3 grid. The ["elm"](https://www.youtube.com/watch?v=IcgmSRJHu_8) way would be to introduce a new type.
 ```elm
 type Thirds
     = First
     | Second
     | Thrids
 
-type alias grid =
-    ( Thirds, Thirds )
-```
-but this just complicates things.
+toInt : Thrids -> Int
+toInt thrids =
+    case thrids of
+        First ->
+            0
+        Second ->
+            1
+        Thirds ->
+            2
 
-So let's implement it in a the easier way.
-```elm
 type alias Grid =
     Dict ( Int, Int ) Mark
 ```
-The state of an ongoing Tic Tac Toe-game consists of two things: The board and the current player.
+but this just complicates things. We will not use it in our code.
 
-![Model](https://orasund.github.io/pixelengine/tictactoe2.png "Model")
-
-**Note:**  
-Think of the Model as the state of the game. In Elm the convention is to name it "Model", but for games this term might be confusing.
+### State
 ```elm
 type alias Model =
     { grid : Grid
     , nextMark : Mark
     }
 ```
+The state of an ongoing Tic Tac Toe-game consists of two things: The board and the current player.
+
+![Model](https://orasund.github.io/pixelengine/tictactoe2.png "Model")
+
+**Note:**  
+Think of the `Model` as the state of the game. In Elm the convention is to name it `Model`, but for games this term might be confusing.
+### Actions
 What are the things a user should be able to do?
 * We want to be able to place a mark. (`setMark (x,y)`)
 * Once the game is over we want to be able to `reset` the game.
@@ -52,9 +64,7 @@ type Msg
     | Reset
     | None --having a "Do nothing" `Msg` is often quite a cheap fix.
 ```
-# Initial State
-
-# Work In Progress
+## Initial State
 ```elm
 newGame : Model
 newGame =
@@ -68,14 +78,11 @@ init _ =
     ( newGame
     , Cmd.none
     )
+```
+Normally you will want to restart the game (for example after the game was lost) so it good to define a starting state `newGame` that is separate to your `init` function.
 
-
-
-{------------------------
-   UPDATE
-------------------------}
-
-
+## Update
+```elm
 flip : Mark -> Mark
 flip mark =
     case mark of
@@ -123,36 +130,9 @@ update msg ({ grid, nextMark } as model) =
                just ignore it.
             -}
             defaultCase
-
-
-
-{------------------------
-   SUBSCRIPTIONS
-------------------------}
-
-
-subscriptions : Model -> Sub Msg
-subscriptions _ =
-    Sub.none
-
-
-
-{------------------------
-   CONTROLS
-------------------------}
-
-
-controls : Input -> Msg
-controls _ =
-    None
-
-
-
-{------------------------
-   VIEW
-------------------------}
-
-
+```
+## View
+```elm
 getTile : ( Int, Int ) -> Grid -> Tile Msg
 getTile ( x, y ) grid =
     let
@@ -247,20 +227,4 @@ view { grid } =
             )
         ]
     }
-
-
-
-{------------------------
-   MAIN
-------------------------}
-
-main : PixelEngine () Model Msg
-main =
-    game
-        { init = init
-        , update = update
-        , subscriptions = subscriptions
-        , view = view
-        , controls = controls
-        }
 ```
