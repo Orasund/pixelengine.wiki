@@ -166,10 +166,10 @@ For our game we use four Tiles:
 * Cell filled with a cross
 * restart button
 
+![Tileset](https://orasund.github.io/pixelengine/tictactoe3.png "Tileset")
+
 **Note:**  
 everything that is clickable needs to be a tile. Thats why the restart button needs to have its own Tile.
-
-![Tileset](https://orasund.github.io/pixelengine/tictactoe3.png "Tileset")
 
 ## Drawing The Screen
 ```elm
