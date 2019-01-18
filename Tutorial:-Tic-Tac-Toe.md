@@ -8,7 +8,7 @@ type Mark
     = Nought
     | Cross
 ```
-In Tic Tac Toe we have two players: one is playing Noughts, the other Crosses.
+In Tic Tac Toe we have two players: one is playing _Noughts_, the other _Crosses_.
 
 ![Noughts and Crosses](https://orasund.github.io/pixelengine/tictactoe1.png "Noughts and Crosses")
 
@@ -17,7 +17,7 @@ In Tic Tac Toe we have two players: one is playing Noughts, the other Crosses.
 type alias Grid =
     Dict ( Int, Int ) Mark
 ```
-The board is a 3x3 grid. The ["elm"](https://www.youtube.com/watch?v=IcgmSRJHu_8) way would be to introduce a new type.
+The board is a 3x3 `Grid`. The "elm" way would be to introduce a new type. (checkout [Making impossible states impossible by Richard Feldman](https://www.youtube.com/watch?v=IcgmSRJHu_8))
 ```elm
 type Thirds
     = First
@@ -37,7 +37,7 @@ toInt thrids =
 type alias Grid =
     Dict ( Int, Int ) Mark
 ```
-but this just complicates things. We will not use it in our code.
+But this just complicates things. We will not use it in our code.
 
 ### State
 ```elm
@@ -46,7 +46,7 @@ type alias Model =
     , nextMark : Mark
     }
 ```
-The state of an ongoing Tic Tac Toe-game consists of two things: The board and the current player.
+The state of an ongoing Tic Tac Toe-game consists of two things: The board(`grid`) and the current player(`nextMark`).
 
 ![Model](https://orasund.github.io/pixelengine/tictactoe2.png "Model")
 
@@ -54,13 +54,13 @@ The state of an ongoing Tic Tac Toe-game consists of two things: The board and t
 Think of the `Model` as the state of the game. In Elm the convention is to name it `Model`, but for games this term might be confusing.
 ### Actions
 What are the things a user should be able to do?
-* We want to be able to place a mark. (`setMark (x,y)`)
+* We want to be able to place a mark. (`PlaceMark (x,y)`)
 * Once the game is over we want to be able to `reset` the game.
 
-Additionally, we need a "Do Nothing" `Msg`. This is because the `PixelEngine`-package also listens to keyboard.
+Additionally, we need a "Do Nothing" `Msg`. This is because the `PixelEngine`-package also listens to keyboard, and for this tutorial we dont want a key press to do anything.
 ```elm
 type Msg
-    = SetMark ( Int, Int )
+    = PlaceMark ( Int, Int )
     | Reset
     | None --having a "Do nothing" `Msg` is often quite a cheap fix.
 ```
@@ -79,7 +79,7 @@ init _ =
     , Cmd.none
     )
 ```
-Normally you will want to restart the game (for example after the game was lost) so it good to define a starting state `newGame` that is separate to your `init` function.
+Normally you will want a way to restart the game (for example after the game was lost), so it good to define a starting state `newGame` that is separate to your `init` function.
 
 ## Update
 ```elm
@@ -101,7 +101,7 @@ update msg ({ grid, nextMark } as model) =
             ( model, Cmd.none )
     in
     case msg of
-        SetMark ( x, y ) ->
+        PlaceMark ( x, y ) ->
             if x >= 0 && x < 3 && y >= 0 && y < 3 then
                 case grid |> Dict.get ( x, y ) of
                     Nothing ->
@@ -134,22 +134,25 @@ update msg ({ grid, nextMark } as model) =
 ## View
 ### Tiles
 ```elm
+none : ( Int, Int ) -> Tile Msg
+none pos =
+    tile ( 0, 0 )
+        |> Tile.withAttributes [ Tile.onClick (PlaceMark pos) ]
+
+nought : Tile Msg
+nought =
+    tile ( 0, 1 )
+
+cross : Tile Msg
+cross =
+    tile ( 1, 1 )
+
+reset : Tile Msg
+reset =
+    tile ( 1, 0 ) |> Tile.withAttributes [ Tile.onClick Reset ]
+
 getTile : ( Int, Int ) -> Grid -> Tile Msg
 getTile ( x, y ) grid =
-    let
-        none : ( Int, Int ) -> Tile Msg
-        none pos =
-            tile ( 0, 0 )
-                |> Tile.withAttributes [ Tile.onClick (SetMark pos) ]
-
-        nought : Tile Msg
-        nought =
-            tile ( 0, 1 )
-
-        cross : Tile Msg
-        cross =
-            tile ( 1, 1 )
-    in
     case grid |> Dict.get ( x, y ) of
         Just Nought ->
             nought
@@ -161,15 +164,15 @@ getTile ( x, y ) grid =
             none ( x, y )
 ```
 For our game we use four Tiles:
-* empty Cell
+* Empty Cell
 * Cell filled with a nought
 * Cell filled with a cross
-* restart button
+* Restart button
 
 ![Tileset](https://orasund.github.io/pixelengine/tictactoe3.png "Tileset")
 
 **Note:**  
-everything that is clickable needs to be a tile. Thats why the restart button needs to have its own Tile.
+Everything that is clickable needs to be a `Tile`. That's why the restart button is a `Tile` as well.
 
 ## Drawing The Screen
 ```elm
@@ -184,8 +187,10 @@ foldOverGrid { width, height } function =
                         list
             )
             []
-
-
+```
+With the way how we implemented the grid, its now important that we do draw every element of the 3x3 _grid_.
+For this I have created a `foldOverGrid` function that can be used in similar projects as well.
+```elm
 view : Model -> { title : String, options : Options Msg, body : List (Area Msg) }
 view { grid } =
     let
@@ -215,10 +220,6 @@ view { grid } =
                 , width = 80
                 , source = "background.png"
                 }
-
-        reset : Tile Msg
-        reset =
-            tile ( 1, 0 ) |> Tile.withAttributes [ Tile.onClick Reset ]
     in
     { title = "Tic Tac Toe"
     , options = Graphics.options { width = width, transitionSpeedInSec = 0.2 }
@@ -241,5 +242,3 @@ view { grid } =
         ]
     }
 ```
-With the way how we implemented the grid, its now important that we no draw every element of the 3x3 grid.
-For this i have created a foldOverGrid function that can be used in similar projects as well.
