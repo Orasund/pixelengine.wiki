@@ -190,6 +190,9 @@ foldOverGrid { width, height } function =
 ```
 With the way how we implemented the grid, its now important that we do draw every element of the 3x3 _grid_.
 For this I have created a `foldOverGrid` function that can be used in similar projects as well.
+
+![The Grid](https://orasund.github.io/pixelengine/tictactoe4.png "The Grid")
+
 ```elm
 view : Model -> { title : String, options : Options Msg, body : List (Area Msg) }
 view { grid } =
