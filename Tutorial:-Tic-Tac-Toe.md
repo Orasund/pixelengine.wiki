@@ -57,12 +57,10 @@ What are the things a user should be able to do?
 * We want to be able to place a mark. (`PlaceMark (x,y)`)
 * Once the game is over we want to be able to `reset` the game.
 
-Additionally, we need a "Do Nothing" `Msg`. This is because the `PixelEngine`-package also listens to keyboard, and for this tutorial we dont want a key press to do anything.
 ```elm
 type Msg
     = PlaceMark ( Int, Int )
     | Reset
-    | None --having a "Do nothing" `Msg` is often quite a cheap fix.
 ```
 ## Initial State
 ```elm
@@ -124,12 +122,6 @@ update msg ({ grid, nextMark } as model) =
 
         Reset ->
             ( newGame, Cmd.none )
-
-        None ->
-            {- This fires whenever a Keyboard input was made. In our case we
-               just ignore it.
-            -}
-            defaultCase
 ```
 ## View
 ### Tiles
