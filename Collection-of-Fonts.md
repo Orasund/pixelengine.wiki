@@ -55,8 +55,7 @@ Crazy fonts that shout "Look at me, I am important".
 ### Berlin
 ![Berlin16x16](https://orasund.github.io/pixelengine/fonts/Berlin16x16.png)![Berlin8x8](https://orasund.github.io/pixelengine/fonts/Berlin8x8.png)  
 ![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share](https://opengameart.org/content/new-original-grafx2-font-collection).
-### Japan
-![Japan16x16](https://orasund.github.io/pixelengine/fonts/Japan16x16.png)![Japan8x8](https://orasund.github.io/pixelengine/fonts/Japan8x8.png)  
+### Japan  
 ![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share](https://opengameart.org/content/new-original-grafx2-font-collection).
 ### Techno
 ![Techno16x16](https://orasund.github.io/pixelengine/fonts/Techno16x16.png)![Techno8x8](https://orasund.github.io/pixelengine/fonts/Techno8x8.png)  
