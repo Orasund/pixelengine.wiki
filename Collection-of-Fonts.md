@@ -18,14 +18,17 @@ Clean nice fonts but it gets strenuous if multiple lines of text are on top of e
 ### Boxy Bold Font+
 ![BoxyFontPlus16x16](https://orasund.github.io/pixelengine/fonts/BoxyBoldFontPlus16x16.png)![BoxyFontPlus8x8](https://orasund.github.io/pixelengine/fonts/BoxyBoldFontPlus8x8.png)  
 ![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share and Clint Bellanger](https://opengameart.org/content/boxy-bold-font-0).
-### Grafx2 Formula
-![Grafx2Formula16x16](https://orasund.github.io/pixelengine/fonts/Grafx2Formula16x16.png)![Grafx2Formula8x8](https://orasund.github.io/pixelengine/fonts/Grafx2Formula8x8.png)  
+### Expire
+![Expire16x16](https://orasund.github.io/pixelengine/fonts/Expire16x16.png)![Expire8x8](https://orasund.github.io/pixelengine/fonts/Expire8x8.png)  
+![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share](https://opengameart.org/content/the-collection-of-8-bit-fonts-for-grafx2-r2).
+### Formula
+![Formula16x16](https://orasund.github.io/pixelengine/fonts/Formula16x16.png)![Formula8x8](https://orasund.github.io/pixelengine/fonts/Formula8x8.png)  
 ![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share](https://opengameart.org/content/new-original-grafx2-font-collection).
-### Grafx2 Mono
-![Grafx2Mono16x16](https://orasund.github.io/pixelengine/fonts/Grafx2Mono16x16.png)![Grafx2Mono8x8](https://orasund.github.io/pixelengine/fonts/Grafx2Mono8x8.png)  
+### Mono
+![Mono16x16](https://orasund.github.io/pixelengine/fonts/Mono16x16.png)![Mono8x8](https://orasund.github.io/pixelengine/fonts/Mono8x8.png)  
 ![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share](https://opengameart.org/content/new-original-grafx2-font-collection).
-### Grafx2 NeoSans
-![Grafx2NeoSans16x16](https://orasund.github.io/pixelengine/fonts/Grafx2NeoSans16x16.png)![Grafx2NeoSans8x8](https://orasund.github.io/pixelengine/fonts/Grafx2NeoSans8x8.png)  
+### NeoSans
+![NeoSans16x16](https://orasund.github.io/pixelengine/fonts/NeoSans16x16.png)![NeoSans8x8](https://orasund.github.io/pixelengine/fonts/NeoSans8x8.png)  
 ![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share](https://opengameart.org/content/new-original-grafx2-font-collection).
 ### Retro Deco
 ![RetroDeco8x16](https://orasund.github.io/pixelengine/fonts/RetroDeco8x16.png)  
@@ -38,8 +41,8 @@ Readable fonts that are sometimes more about function rather than form.
 ### Alagard
 ![Alagard16x16](https://orasund.github.io/pixelengine/fonts/Alagard16x16.png)  
 ![CC-BY-SA](https://opengameart.org/sites/default/files/license_images/cc-by-sa.png) By [Pix2M](https://www.deviantart.com/pix3m/art/Bitmap-font-Alagard-381110713).
-### Grafx2 Kronos
-![Grafx2Kronos16x16](https://orasund.github.io/pixelengine/fonts/Grafx2Kronos16x16.png)![Grafx2Kronos8x8](https://orasund.github.io/pixelengine/fonts/Grafx2Kronos8x8.png)  
+### Kronos
+![Kronos16x16](https://orasund.github.io/pixelengine/fonts/Kronos16x16.png)![Kronos8x8](https://orasund.github.io/pixelengine/fonts/Kronos8x8.png)  
 ![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share](https://opengameart.org/content/new-original-grafx2-font-collection).
 ### Lunaboy
 ![Lunaboy16x16](https://orasund.github.io/pixelengine/fonts/Lunaboy16x16.png)![Lunaboy8x8](https://orasund.github.io/pixelengine/fonts/Lunaboy8x8.png)  
@@ -49,9 +52,12 @@ Readable fonts that are sometimes more about function rather than form.
 ![CC-BY-SA](https://opengameart.org/sites/default/files/license_images/cc-by-sa.png) By [Pix3M](https://www.deviantart.com/pix3m/art/Bitmap-font-Romulus-380739406).
 # Display Fonts
 Crazy fonts that shout "Look at me, I am important".
-### Grafx2 Berlin
-![Grafx2Berlin16x16](https://orasund.github.io/pixelengine/fonts/Grafx2Berlin16x16.png)![Grafx2Berlin8x8](https://orasund.github.io/pixelengine/fonts/Grafx2Berlin8x8.png)  
+### Berlin
+![Berlin16x16](https://orasund.github.io/pixelengine/fonts/Berlin16x16.png)![Berlin8x8](https://orasund.github.io/pixelengine/fonts/Berlin8x8.png)  
 ![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share](https://opengameart.org/content/new-original-grafx2-font-collection).
-### Grafx2 Techno
-![Grafx2Techno16x16](https://orasund.github.io/pixelengine/fonts/Grafx2Techno16x16.png)![Grafx2Techno8x8](https://orasund.github.io/pixelengine/fonts/Grafx2Techno8x8.png)  
+### Japan
+![Japan16x16](https://orasund.github.io/pixelengine/fonts/Japan16x16.png)![Japan8x8](https://orasund.github.io/pixelengine/fonts/Japan8x8.png)  
+![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share](https://opengameart.org/content/new-original-grafx2-font-collection).
+### Techno
+![Techno16x16](https://orasund.github.io/pixelengine/fonts/Techno16x16.png)![Techno8x8](https://orasund.github.io/pixelengine/fonts/Techno8x8.png)  
 ![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share](https://opengameart.org/content/new-original-grafx2-font-collection).
