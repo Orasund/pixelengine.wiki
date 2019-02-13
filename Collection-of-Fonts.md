@@ -25,7 +25,7 @@ Clean nice fonts but it gets strenuous if multiple lines of text are on top of e
 ![Formula16x16](https://orasund.github.io/pixelengine/fonts/Formula16x16.png)![Formula8x8](https://orasund.github.io/pixelengine/fonts/Formula8x8.png)  
 ![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share](https://opengameart.org/content/new-original-grafx2-font-collection).
 ### Mono
-![Mono16x16](https://orasund.github.io/pixelengine/fonts/Mono16x16.png)![Mono8x8](https://orasund.github.io/pixelengine/fonts/Mono8x8.png)  
+![Mono8x16](https://orasund.github.io/pixelengine/fonts/Mono8x16.png)![Mono4x8](https://orasund.github.io/pixelengine/fonts/Mono4x8.png)  
 ![CC0](https://opengameart.org/sites/default/files/license_images/cc0.png) By [usr_share](https://opengameart.org/content/new-original-grafx2-font-collection).
 ### NeoSans
 ![NeoSans16x16](https://orasund.github.io/pixelengine/fonts/NeoSans16x16.png)![NeoSans8x8](https://orasund.github.io/pixelengine/fonts/NeoSans8x8.png)  
