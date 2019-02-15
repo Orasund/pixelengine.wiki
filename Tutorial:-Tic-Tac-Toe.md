@@ -71,7 +71,6 @@ init _ =
     , Cmd.none
     )
 ```
-Normally you will want a way to restart the game (for example after the game was lost), so it good to define a starting state `newGame` that is separate to your `init` function.
 
 ## Update
 ```elm
