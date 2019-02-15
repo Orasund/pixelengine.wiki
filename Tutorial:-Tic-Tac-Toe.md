@@ -1,5 +1,5 @@
 # Tic Tac Toe Tutorial
-Check out [the demo](https://orasund.github.io/pixelengine/TicTacToe/) and the [source files](https://github.com/Orasund/pixelengine/blob/master/examples/TicTacToe/Main.elm) to follow the tutorial.
+Check out [the demo](https://orasund.github.io/pixelengine/TicTacToe/) and the [source files](https://github.com/Orasund/pixelengine/blob/master/examples/TicTacToe/TicTacToe.elm) to follow the tutorial.
 
 ## Types
 ### Players
