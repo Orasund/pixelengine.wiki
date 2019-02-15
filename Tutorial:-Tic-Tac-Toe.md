@@ -64,16 +64,11 @@ type Msg
 ```
 ## Initial State
 ```elm
-newGame : Model
-newGame =
-    { grid = Dict.empty
-    , nextMark = Cross
-    }
-
-
 init : () -> ( Model, Cmd Msg )
 init _ =
-    ( newGame
+    ( { grid = Dict.empty
+      , nextMark = Cross
+      }
     , Cmd.none
     )
 ```
@@ -121,7 +116,7 @@ update msg ({ grid, nextMark } as model) =
                 defaultCase
 
         Reset ->
-            ( newGame, Cmd.none )
+            init ()
 ```
 ## View
 ### Tiles
