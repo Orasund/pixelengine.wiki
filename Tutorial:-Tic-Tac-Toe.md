@@ -118,6 +118,7 @@ update msg ({ grid, nextMark } as model) =
         Reset ->
             init ()
 ```
+The update function is very straight forward: First we validate if this move is actually legit, and then we update the board accordently and flip the current player.
 ## View
 ### Tiles
 ```elm
