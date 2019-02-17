@@ -1,4 +1,4 @@
-Check out [the demo](https://orasund.github.io/pixelengine/Snake/) and the [source files](https://github.com/Orasund/pixelengine/blob/master/examples/Snake/Main.elm) to follow the tutorial.
+Check out [the demo](https://orasund.github.io/pixelengine/#Snake) and the [source files](https://github.com/Orasund/pixelengine/blob/master/examples/Snake/Main.elm) to follow the tutorial.
 
 ## Types
 ### Direction
