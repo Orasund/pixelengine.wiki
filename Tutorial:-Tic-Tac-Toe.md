@@ -1,4 +1,4 @@
-Check out [the demo](https://orasund.github.io/pixelengine/TicTacToe/) and the [source files](https://github.com/Orasund/pixelengine/blob/master/examples/TicTacToe/Main.elm) to follow the tutorial.
+Check out [the demo](https://orasund.github.io/pixelengine/#TicTacToe) and the [source files](https://github.com/Orasund/pixelengine/blob/master/examples/TicTacToe/Main.elm) to follow the tutorial.
 
 ## Types
 ### Players
@@ -9,7 +9,7 @@ type Mark
 ```
 In Tic Tac Toe we have two players: one is playing _Noughts_, the other _Crosses_.
 
-![Noughts and Crosses](https://orasund.github.io/pixelengine/tictactoe1.png "Noughts and Crosses")
+![Noughts and Crosses](https://orasund.github.io/pixelengine/docs/tictactoe1.png "Noughts and Crosses")
 
 ### Board
 ```elm
@@ -47,7 +47,7 @@ type alias Model =
 ```
 The state of an ongoing Tic Tac Toe-game consists of two things: The board(`grid`) and the current player(`nextMark`).
 
-![Model](https://orasund.github.io/pixelengine/tictactoe2.png "Model")
+![Model](https://orasund.github.io/pixelengine/docs/tictactoe2.png "Model")
 
 **Note:**  
 Think of the `Model` as the state of the game. In Elm the convention is to name it `Model`, but for games this term might be confusing.
@@ -155,7 +155,7 @@ For our game we use four Tiles:
 * Cell filled with a cross
 * Restart button
 
-![Tileset](https://orasund.github.io/pixelengine/tictactoe3.png "Tileset")
+![Tileset](https://orasund.github.io/pixelengine/docs/tictactoe3.png "Tileset")
 
 **Note:**  
 Everything that is clickable needs to be a `Tile`. That's why the restart button is a `Tile` as well.
@@ -177,7 +177,7 @@ foldOverGrid { width, height } function =
 With the way how we implemented the grid, its now important that we do draw every element of the 3x3 _grid_.
 For this I have created a `foldOverGrid` function that can be used in similar projects as well.
 
-![The Grid](https://orasund.github.io/pixelengine/tictactoe4.png "The Grid")
+![The Grid](https://orasund.github.io/pixelengine/docs/tictactoe4.png "The Grid")
 
 ```elm
 view : Model -> { title : String, options : Options Msg, body : List (Area Msg) }
